@@ -318,8 +318,8 @@
     "unit": "",
     "exampleValue": "UUSI",
     "requirement": "",
-    "allowedValues": "PURETTAVA; SÄILYVÄ; SIIRRETTÄVÄ; KUNNOSTETTAVA; UUSI; VÄLIAIKAINEN;UUDELLEEN KÄYTETTÄVÄ",
-    "description": "Korjauskohteissa käytettävä tieto rakenneosalla. Voidaan käyttää myös jos rakenneosa on uudelleen käytettävä"
+    "allowedValues": "PURETTAVA; SÄILYVÄ; SIIRRETTÄVÄ; KUNNOSTETTAVA; UUSI; VÄLIAIKAINEN;UUDELLEENKÄYTETTÄVÄ",
+    "description": "Korjauskohteissa käytettävä tieto rakenneosalla. Voidaan käyttää myös jos rakenneosa on uudelleenkäytettävä"
   },
   {
     "id": "Ominaisuus-BETK-024",
@@ -333,7 +333,7 @@
     "exampleValue": "16.5.2025",
     "requirement": "",
     "allowedValues": "",
-    "description": "Korjauskohteissa käytettävä tieto rakenneosalla. Voidaan käyttää myös jos rakenneosa on uudelleen käytettävä"
+    "description": "Korjauskohteissa käytettävä tieto rakenneosalla. Voidaan käyttää myös jos rakenneosa on uudelleenkäytettävä"
   },
   {
     "id": "Ominaisuus-BETK-025",
@@ -347,7 +347,7 @@
     "exampleValue": "",
     "requirement": "",
     "allowedValues": "",
-    "description": "Korjauskohteissa käytettävä tieto rakenneosalla. Voidaan käyttää myös jos rakenneosa on uudelleen käytettävä"
+    "description": "Korjauskohteissa käytettävä tieto rakenneosalla. Voidaan käyttää myös jos rakenneosa on uudelleenkäytettävä"
   },
   {
     "id": "Ominaisuus-BETK-026",
@@ -954,7 +954,7 @@
   {
     "id": "Ominaisuus-BETK-069",
     "version": "0.1",
-    "label": "Leveys",
+    "label": "Paksuus",
     "becProperty": "<Uusi>",
     "group": "BETK-Määrät ja geometria",
     "ifcPropertyType": "IfcLengthMeasure",
@@ -996,7 +996,7 @@
   {
     "id": "Ominaisuus-BETK-072",
     "version": "0.1",
-    "label": "Leveys, betoniosat",
+    "label": "Paksuus, betoniosat",
     "becProperty": "Elementin betoniosien paksuus",
     "group": "BETK-Määrät ja geometria",
     "ifcPropertyType": "IfcLengthMeasure",
@@ -1038,7 +1038,7 @@
   {
     "id": "Ominaisuus-BETK-075",
     "version": "0.1",
-    "label": "Leveys, kokonais",
+    "label": "Paksuus, kokonais",
     "becProperty": "Kokoonpano leveys",
     "group": "BETK-Määrät ja geometria",
     "ifcPropertyType": "IfcLengthMeasure",
@@ -1556,7 +1556,7 @@
   {
     "id": "Ominaisuus-BETK-112",
     "version": "0.1",
-    "label": "Nosto, vaadittu tasaava nelipistenosto",
+    "label": "Nosto, tasaava nelipistenosto",
     "becProperty": "<Uusi>",
     "group": "BETK-Asennus",
     "ifcPropertyType": "IfcBoolean",
@@ -1570,7 +1570,7 @@
   {
     "id": "Ominaisuus-BETK-113",
     "version": "0.1",
-    "label": "Nosto,dynaaminen kerroin",
+    "label": "Nosto, dynaaminen kerroin",
     "becProperty": "<Uusi>",
     "group": "BETK-Asennus",
     "ifcPropertyType": "IfcInteger",
@@ -1822,7 +1822,7 @@
   {
     "id": "Ominaisuus-BETK-131",
     "version": "0.1",
-    "label": "Materiaali, laatu",
+    "label": "Materiaalin laatu",
     "becProperty": "<Uusi>",
     "group": "BETK-Materiaali",
     "ifcPropertyType": "IfcLabel",
@@ -2074,7 +2074,7 @@
   {
     "id": "Ominaisuus-BETK-149",
     "version": "0.1",
-    "label": "Rasitusluokka, ulkokuori",
+    "label": "Rasitusluokka ulkokuori",
     "becProperty": "<Uusi>",
     "group": "BETK-Materiaali",
     "ifcPropertyType": "IfcLabel",
@@ -2112,5 +2112,145 @@
     "requirement": "001_Tarjousvaihe",
     "allowedValues": "Ei asetettu;Ei korroosioriskiä;Raudoitettu rakenne kuivissa sisätiloissa;Maanalainen rakenne, pysyy erittäin kosteana;Sateelta suojattu ulkorakenne, ei pakkasrasitusta;Sateelta suojattu pystyrakenne, pakkasrasitus;Osittain sateelta suojattu pystyrakenne, pakkasrasitus;Sateelta osittain tai kokonaan suojaamaton vaakarakenne, pakkasrasitus;Sateelle altis suojaamaton vaakarakenne, pakkasrasitus;Kloridirasitettu rakenne sisätiloissa;Sateelta suojattu rakenne, kloridirasitus ja lievä pakkas-suolarasitus;Sateelta suojaaamaton rakenne, kloridirasitus ja lievä pakkas-suolarasitus;Osittain sateelta suojattu rakenne, kloridirasitus ja lievä pakkas-suolarasitus;Sateelta suojattu rakenne, kloridirasitus ja ankara pakkas-suolarasitus;Sateelta suojaaamaton rakenne, kloridirasitus ja ankara pakkas-suolarasitus;Osittain sateelta suojattu rakenne, kloridirasitus ja ankara pakkas-suolarasitus;Merivedenalainen rakenne;Meren rannalla, roiskevyöhykkeessä oleva rakenne;Muu rasitusluokkayhdistelmä",
     "description": "Rasitusluokka, kuvaus"
+  },
+  {
+    "id": "Ominaisuus-BETK-151",
+    "version": "0.1",
+    "label": "Massa, laskentamenetelmä",
+    "becProperty": "Elementin paino",
+    "group": "BETK-Määrät ja geometria",
+    "ifcPropertyType": "IfcMassMeasure",
+    "dataType": "Number",
+    "unit": "kg",
+    "exampleValue": "2500",
+    "requirement": "001_Tarjousvaihe",
+    "allowedValues": "",
+    "description": "Elementin massa"
+  },
+  {
+    "id": "Ominaisuus-BETK-152",
+    "version": "0.1",
+    "label": "Nosto, kyljestänosto sallittu",
+    "becProperty": "<Uusi>",
+    "group": "BETK-Asennus",
+    "ifcPropertyType": "IfcBoolean",
+    "dataType": "Boolean",
+    "unit": "",
+    "exampleValue": "False",
+    "requirement": "003_Asennus",
+    "allowedValues": "True; False",
+    "description": "Suunnittelijan ilmoittama tieto nostotavasta"
+  },
+  {
+    "id": "Ominaisuus-BETK-153",
+    "version": "0.1",
+    "label": "Pinta-ala, alapinnat",
+    "becProperty": "<Uusi>",
+    "group": "BETK-Määrät ja geometria",
+    "ifcPropertyType": "IfcAreaMeasure",
+    "dataType": "Number",
+    "unit": "m2",
+    "exampleValue": "18.2",
+    "requirement": "001_Tarjousvaihe",
+    "allowedValues": "",
+    "description": "pv-rakenteille kirjoitettava tieto"
+  },
+  {
+    "id": "Ominaisuus-BETK-154",
+    "version": "0.1",
+    "label": "Pinta-ala, sivupinnat",
+    "becProperty": "<Uusi>",
+    "group": "BETK-Määrät ja geometria",
+    "ifcPropertyType": "IfcAreaMeasure",
+    "dataType": "Number",
+    "unit": "m2",
+    "exampleValue": "18.2",
+    "requirement": "001_Tarjousvaihe",
+    "allowedValues": "",
+    "description": "Esim. pilareilla sivujen pinta-ala"
+  },
+  {
+    "id": "Ominaisuus-BETK-155",
+    "version": "0.1",
+    "label": "Pinta-ala, yläpinnat",
+    "becProperty": "<Uusi>",
+    "group": "BETK-Määrät ja geometria",
+    "ifcPropertyType": "IfcAreaMeasure",
+    "dataType": "Number",
+    "unit": "m2",
+    "exampleValue": "18.2",
+    "requirement": "001_Tarjousvaihe",
+    "allowedValues": "",
+    "description": "pv-rakenteille kirjoitettava tieto"
+  },
+  {
+    "id": "Ominaisuus-BETK-156",
+    "version": "0.1",
+    "label": "Pinta-ala, etupinta, brutto",
+    "becProperty": "<Uusi>",
+    "group": "BETK-Määrät ja geometria",
+    "ifcPropertyType": "IfcAreaMeasure",
+    "dataType": "Number",
+    "unit": "m2",
+    "exampleValue": "18.2",
+    "requirement": "001_Tarjousvaihe",
+    "allowedValues": "",
+    "description": "SW-elementin etupinta"
+  },
+  {
+    "id": "Ominaisuus-BETK-156",
+    "version": "0.1",
+    "label": "Pinta-ala, etupinta, netto",
+    "becProperty": "<Uusi>",
+    "group": "BETK-Määrät ja geometria",
+    "ifcPropertyType": "IfcAreaMeasure",
+    "dataType": "Number",
+    "unit": "m2",
+    "exampleValue": "18.2",
+    "requirement": "001_Tarjousvaihe",
+    "allowedValues": "",
+    "description": "SW-elementin etupinta"
+  },
+  {
+    "id": "Ominaisuus-BETK-157",
+    "version": "0.1",
+    "label": "Poikkileikkaus",
+    "becProperty": "<Uusi>",
+    "group": "BETK-Määrät ja geometria",
+    "ifcPropertyType": "IfcLabel",
+    "dataType": "Text",
+    "unit": "",
+    "exampleValue": "D50",
+    "requirement": "002_Valmistus",
+    "allowedValues": "",
+    "description": "Kirjoitetaan muille kuin betonielementeille"
+  },
+  {
+    "id": "Ominaisuus-BETK-076",
+    "version": "0.1",
+    "label": "Tilavuus",
+    "becProperty": "<Uusi>",
+    "group": "BETK-Määrät ja geometria",
+    "ifcPropertyType": "IfcVolumeMeasure",
+    "dataType": "Number",
+    "unit": "m3",
+    "exampleValue": "5.6",
+    "requirement": "002_Valmistus",
+    "allowedValues": "",
+    "description": "Kirjoitetaan muille kuin betonielementeille"
+  },
+  {
+    "id": "Ominaisuus-BETK-076",
+    "version": "0.1",
+    "label": "Tilavuus, netto",
+    "becProperty": "<Uusi>",
+    "group": "BETK-Määrät ja geometria",
+    "ifcPropertyType": "IfcVolumeMeasure",
+    "dataType": "Number",
+    "unit": "m3",
+    "exampleValue": "5.6",
+    "requirement": "002_Valmistus",
+    "allowedValues": "",
+    "description": "Kirjoitetaan muille kuin betonielementeille"
   }
 ]
