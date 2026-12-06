@@ -1,6 +1,9 @@
 ---
 title: Muutosloki
 ---
+## 7.12.2026
+Omainaisuuksia päivitetty ja elementtityyppikohtaisia määrityksiä tarkennettu.
+
 ## 18.11.2026
 - Sivustolle lisätty tumma teema, joka seuraa käyttöjärjestelmän asetusta ja on vaihdettavissa yläpalkin painikkeesta.
 - **Ominaisuudet**-sivun vasen sivupalkki on nyt piilotettavissa, ja **ELE-KOODISTOT** (**BETONIELEMENTIT**) aukeaa oletuksena pääryhmä avattuna (**VALUOSAKOODISTOT** ja **OMINAISUUSRYHMÄT** pysyvät suljettuina).
