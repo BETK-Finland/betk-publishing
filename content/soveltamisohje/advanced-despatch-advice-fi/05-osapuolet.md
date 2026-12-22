@@ -16,7 +16,7 @@ Lähetysilmoitus erottaa logistiset osapuolet (lähettäjä ja vastaanottaja) ka
 | `cbc:EndpointID` | `@schemeID` | Huomiot |
 |---|---|---|
 | `003712345678` | `0216` | Suomalainen OVT-tunnus: kiinteä `0037`, Y-tunnus ilman väliviivaa ja valinnainen enintään 5 merkin tarkenne (numerot tai `A–Z`). |
-| `6412345678901` | `0088` | GLN (Global Location Number), jota hallinnoi GS1. |
+| `6412345678901` | `0088` | GLN (Global Location Number), GS1 hallinnoima sijainti- ja osapuolitunnus. |
 
 `cac:PartyIdentification` / `cbc:ID` voi sisältää osapuolten ymmärtämän sisäisen tunnisteen, esimerkiksi tehtaan GLN-tunnuksen. `@schemeID` ei ole pakollinen.
 
